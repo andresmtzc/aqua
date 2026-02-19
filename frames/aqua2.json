@@ -1,0 +1,1135 @@
+{
+  "yawFix": 0,
+  "rawPoints": [
+    {
+      "index": 1,
+      "lat": 25.437605,
+      "lon": -100.18089166666665,
+      "imageUrl": "blob:https://andresmtzc.github.io/03bd7fb8-7760-4901-9d34-0b9dc42dc503"
+    },
+    {
+      "index": 2,
+      "lat": 25.43754656692744,
+      "lon": -100.18087318788906,
+      "imageUrl": "blob:https://andresmtzc.github.io/696fec80-5fc6-4a0e-bb84-74f7fb2c4e53"
+    },
+    {
+      "index": 3,
+      "lat": 25.437488603378497,
+      "lon": -100.18085262537024,
+      "imageUrl": "blob:https://andresmtzc.github.io/646c14cc-6785-4141-abf8-a7cab89b8319"
+    },
+    {
+      "index": 4,
+      "lat": 25.437430723684134,
+      "lon": -100.18083166698126,
+      "imageUrl": "blob:https://andresmtzc.github.io/c560c5a2-b435-4007-b232-11895b540398"
+    },
+    {
+      "index": 5,
+      "lat": 25.437372790569945,
+      "lon": -100.18081095737158,
+      "imageUrl": "blob:https://andresmtzc.github.io/9e432659-11bb-45f0-9d6e-2a0bb403c2fd"
+    },
+    {
+      "index": 6,
+      "lat": 25.437314797682895,
+      "lon": -100.18079043262755,
+      "imageUrl": "blob:https://andresmtzc.github.io/69679743-4e3c-4e80-8947-f81f774c55ed"
+    },
+    {
+      "index": 7,
+      "lat": 25.437256718373543,
+      "lon": -100.1807702206835,
+      "imageUrl": "blob:https://andresmtzc.github.io/d67b5142-1a5d-4a64-bcca-9b3a68146b85"
+    },
+    {
+      "index": 8,
+      "lat": 25.437198697066805,
+      "lon": -100.18074977294278,
+      "imageUrl": "blob:https://andresmtzc.github.io/d5deee1e-4edc-409c-931a-41a6718e0ec1"
+    },
+    {
+      "index": 9,
+      "lat": 25.437140675823084,
+      "lon": -100.1807293348456,
+      "imageUrl": "blob:https://andresmtzc.github.io/9ff9cc69-5e28-4735-938f-846c204ae7e2"
+    },
+    {
+      "index": 10,
+      "lat": 25.43708247944647,
+      "lon": -100.18070952143411,
+      "imageUrl": "blob:https://andresmtzc.github.io/fdd881e0-fcfe-4ea9-b2b2-2a91c04c0a3a"
+    },
+    {
+      "index": 11,
+      "lat": 25.437024478910857,
+      "lon": -100.18068901787991,
+      "imageUrl": "blob:https://andresmtzc.github.io/e5074f49-fa5e-49b7-9b17-5ae290fcabca"
+    },
+    {
+      "index": 12,
+      "lat": 25.436966471291516,
+      "lon": -100.18066852924258,
+      "imageUrl": "blob:https://andresmtzc.github.io/274f54e7-6c25-4128-9f81-d594cd6de962"
+    },
+    {
+      "index": 13,
+      "lat": 25.43690886210301,
+      "lon": -100.1806467231603,
+      "imageUrl": "blob:https://andresmtzc.github.io/fcdf2d85-0420-498c-92bf-8c72009fbbed"
+    },
+    {
+      "index": 14,
+      "lat": 25.436851489090447,
+      "lon": -100.18062413759152,
+      "imageUrl": "blob:https://andresmtzc.github.io/b9dc01a4-e678-4668-83b0-f8111c631429"
+    },
+    {
+      "index": 15,
+      "lat": 25.436793651101866,
+      "lon": -100.18060308070015,
+      "imageUrl": "blob:https://andresmtzc.github.io/dd3977d0-92fe-4cdc-a46f-0b815b8cf6ea"
+    },
+    {
+      "index": 16,
+      "lat": 25.43673612540449,
+      "lon": -100.18058097798303,
+      "imageUrl": "blob:https://andresmtzc.github.io/4cecc8c0-831d-4ce6-ae7b-ac0d394be915"
+    },
+    {
+      "index": 17,
+      "lat": 25.436678510370196,
+      "lon": -100.18055918534209,
+      "imageUrl": "blob:https://andresmtzc.github.io/a67165cd-71d6-46f2-8353-35146450687d"
+    },
+    {
+      "index": 18,
+      "lat": 25.436620433991273,
+      "lon": -100.18053893012667,
+      "imageUrl": "blob:https://andresmtzc.github.io/5cb3f979-9b69-48f7-8e0c-1253487fc15e"
+    },
+    {
+      "index": 19,
+      "lat": 25.43656251332143,
+      "lon": -100.1805181365675,
+      "imageUrl": "blob:https://andresmtzc.github.io/78ea4bf2-dfb7-4ef9-9cef-b18e66b874a0"
+    },
+    {
+      "index": 20,
+      "lat": 25.4365045658225,
+      "lon": -100.1804974517468,
+      "imageUrl": "blob:https://andresmtzc.github.io/2f7d870e-bdc2-4f51-a912-cc830f8df04d"
+    },
+    {
+      "index": 21,
+      "lat": 25.436447376356817,
+      "lon": -100.18047436008374,
+      "imageUrl": "blob:https://andresmtzc.github.io/b609061e-9f21-4667-b0cd-18681be8a7e8"
+    },
+    {
+      "index": 22,
+      "lat": 25.436390993987715,
+      "lon": -100.18044891679439,
+      "imageUrl": "blob:https://andresmtzc.github.io/7e6d1636-ce28-40e6-83bc-6b2e771c84c9"
+    },
+    {
+      "index": 23,
+      "lat": 25.436335059588266,
+      "lon": -100.18042231119715,
+      "imageUrl": "blob:https://andresmtzc.github.io/b6a078f1-c785-4f32-a1be-713c92a9a954"
+    },
+    {
+      "index": 24,
+      "lat": 25.436278673199688,
+      "lon": -100.18039690100517,
+      "imageUrl": "blob:https://andresmtzc.github.io/477cf9ce-5d1e-428b-a024-028a5ac357cd"
+    },
+    {
+      "index": 25,
+      "lat": 25.436221102207654,
+      "lon": -100.18037498164396,
+      "imageUrl": "blob:https://andresmtzc.github.io/8795389d-d074-4ce4-be1f-95e7beb07916"
+    },
+    {
+      "index": 26,
+      "lat": 25.436162734004817,
+      "lon": -100.18035578062985,
+      "imageUrl": "blob:https://andresmtzc.github.io/f110ca68-7bb4-40bb-b514-6ac7fb76978a"
+    },
+    {
+      "index": 27,
+      "lat": 25.436103950120952,
+      "lon": -100.18033823052723,
+      "imageUrl": "blob:https://andresmtzc.github.io/b3f71c0c-86e2-499c-b834-3976a27c992b"
+    },
+    {
+      "index": 28,
+      "lat": 25.43604458075982,
+      "lon": -100.18032322017392,
+      "imageUrl": "blob:https://andresmtzc.github.io/d96c0b5a-ff78-4c16-8da6-777b538dbaf2"
+    },
+    {
+      "index": 29,
+      "lat": 25.435985340979993,
+      "lon": -100.18030759768178,
+      "imageUrl": "blob:https://andresmtzc.github.io/ba1be995-7cf6-4a3d-b727-7dd044aa355e"
+    },
+    {
+      "index": 30,
+      "lat": 25.435926483192297,
+      "lon": -100.1802903952078,
+      "imageUrl": "blob:https://andresmtzc.github.io/88b77a12-9ee2-4bd1-aed7-3e31a603c4a6"
+    },
+    {
+      "index": 31,
+      "lat": 25.435868076333275,
+      "lon": -100.18027137407654,
+      "imageUrl": "blob:https://andresmtzc.github.io/cc3f3bba-61ed-4a30-9520-dc33d97ccf86"
+    },
+    {
+      "index": 32,
+      "lat": 25.435809684087893,
+      "lon": -100.18025228364014,
+      "imageUrl": "blob:https://andresmtzc.github.io/d2761ae3-fd6a-4b5f-8c18-ae58bcd254f0"
+    },
+    {
+      "index": 33,
+      "lat": 25.435751499677743,
+      "lon": -100.18023242898481,
+      "imageUrl": "blob:https://andresmtzc.github.io/960afca4-b9e1-4b7e-b784-5f3d89bccb33"
+    },
+    {
+      "index": 34,
+      "lat": 25.435693218213636,
+      "lon": -100.1802129264645,
+      "imageUrl": "blob:https://andresmtzc.github.io/8c2b1c73-7545-4e63-8aaf-8f6f6fdfa94a"
+    },
+    {
+      "index": 35,
+      "lat": 25.435634866085294,
+      "lon": -100.18019366961494,
+      "imageUrl": "blob:https://andresmtzc.github.io/4381fa44-ef6f-44c4-b444-919a3a6b5f7f"
+    },
+    {
+      "index": 36,
+      "lat": 25.435576503664247,
+      "lon": -100.18017447169751,
+      "imageUrl": "blob:https://andresmtzc.github.io/5a9963e1-11d2-4b38-a4b3-f28ada91135f"
+    },
+    {
+      "index": 37,
+      "lat": 25.435518220257624,
+      "lon": -100.1801549611219,
+      "imageUrl": "blob:https://andresmtzc.github.io/3b460bb6-78e5-41f5-8a6b-248a2130b756"
+    },
+    {
+      "index": 38,
+      "lat": 25.435459845772602,
+      "lon": -100.18013580408044,
+      "imageUrl": "blob:https://andresmtzc.github.io/56aad287-b307-4b70-bfb4-db7607ffadd6"
+    },
+    {
+      "index": 39,
+      "lat": 25.435401641787866,
+      "lon": -100.18011602095642,
+      "imageUrl": "blob:https://andresmtzc.github.io/09b65d9b-5701-4379-b9e6-9eb6b72e3d75"
+    },
+    {
+      "index": 40,
+      "lat": 25.435343618274242,
+      "lon": -100.18009569707169,
+      "imageUrl": "blob:https://andresmtzc.github.io/22985a25-ec04-40fc-b798-93df996b97f5"
+    },
+    {
+      "index": 41,
+      "lat": 25.43528823881747,
+      "lon": -100.18006899946363,
+      "imageUrl": "blob:https://andresmtzc.github.io/736781c2-bb89-41fd-b37b-6bf076f54cf7"
+    },
+    {
+      "index": 42,
+      "lat": 25.43526404509814,
+      "lon": -100.18000965249735,
+      "imageUrl": "blob:https://andresmtzc.github.io/a281f8d6-bd8c-47d7-b34f-684f09a0f471"
+    },
+    {
+      "index": 43,
+      "lat": 25.435278488870157,
+      "lon": -100.17994494639642,
+      "imageUrl": "blob:https://andresmtzc.github.io/83f2a7f5-1f46-456e-8db2-669f1c7f42cd"
+    },
+    {
+      "index": 44,
+      "lat": 25.435310561513656,
+      "lon": -100.1798878110862,
+      "imageUrl": "blob:https://andresmtzc.github.io/4a7a2874-3085-4b5a-8b95-319a5828df6f"
+    },
+    {
+      "index": 45,
+      "lat": 25.435347926423628,
+      "lon": -100.1798345752085,
+      "imageUrl": "blob:https://andresmtzc.github.io/9e541022-f6b7-4032-b254-6c6a0ae4a3b4"
+    },
+    {
+      "index": 46,
+      "lat": 25.435383000309084,
+      "lon": -100.17977947328171,
+      "imageUrl": "blob:https://andresmtzc.github.io/bf9871d1-c286-489e-a733-665128050940"
+    },
+    {
+      "index": 47,
+      "lat": 25.43541480470709,
+      "lon": -100.17972199611053,
+      "imageUrl": "blob:https://andresmtzc.github.io/c554caee-729b-4ab6-ad29-3b1c57e91547"
+    },
+    {
+      "index": 48,
+      "lat": 25.435444648600885,
+      "lon": -100.17966323167393,
+      "imageUrl": "blob:https://andresmtzc.github.io/4788d8d0-fcd6-4e72-9a18-89225914c8a4"
+    },
+    {
+      "index": 49,
+      "lat": 25.43547083040758,
+      "lon": -100.17960236703978,
+      "imageUrl": "blob:https://andresmtzc.github.io/cd15eb8f-23ba-4a2b-bb35-60a0c8dd5e0a"
+    },
+    {
+      "index": 50,
+      "lat": 25.435495247314087,
+      "lon": -100.17954060870291,
+      "imageUrl": "blob:https://andresmtzc.github.io/a99a992a-7de2-4402-a6ee-34d539f4a9c0"
+    },
+    {
+      "index": 51,
+      "lat": 25.435519266449276,
+      "lon": -100.17947869646238,
+      "imageUrl": "blob:https://andresmtzc.github.io/38a5ada9-a9a0-4fa9-aa96-cf0d04897f6c"
+    },
+    {
+      "index": 52,
+      "lat": 25.435558558859896,
+      "lon": -100.17942865116058,
+      "imageUrl": "blob:https://andresmtzc.github.io/0026c337-63bf-4d6b-939b-33556c99fef2"
+    },
+    {
+      "index": 53,
+      "lat": 25.435617241081975,
+      "lon": -100.17941297310963,
+      "imageUrl": "blob:https://andresmtzc.github.io/98ca5644-b767-41ea-92f0-0ec2c9e08b92"
+    },
+    {
+      "index": 54,
+      "lat": 25.435676433947084,
+      "lon": -100.17942758798364,
+      "imageUrl": "blob:https://andresmtzc.github.io/1e7f8b71-25e6-433b-afce-ba675897199a"
+    },
+    {
+      "index": 55,
+      "lat": 25.43573383745636,
+      "lon": -100.17945006742815,
+      "imageUrl": "blob:https://andresmtzc.github.io/01008d93-2ee0-486e-a2ec-34ff052f340c"
+    },
+    {
+      "index": 56,
+      "lat": 25.43579178120189,
+      "lon": -100.17947072310729,
+      "imageUrl": "blob:https://andresmtzc.github.io/328b9139-efce-41b3-82e8-9759a44139d6"
+    },
+    {
+      "index": 57,
+      "lat": 25.435850422348516,
+      "lon": -100.17948879400149,
+      "imageUrl": "blob:https://andresmtzc.github.io/54e24458-8d25-4427-b075-84040329dc2f"
+    },
+    {
+      "index": 58,
+      "lat": 25.435909066439553,
+      "lon": -100.17950691153348,
+      "imageUrl": "blob:https://andresmtzc.github.io/9e29d3ad-14e3-497b-b820-06235b662358"
+    },
+    {
+      "index": 59,
+      "lat": 25.43596737431865,
+      "lon": -100.17952632882323,
+      "imageUrl": "blob:https://andresmtzc.github.io/fdb6b987-3f23-426c-966f-b70d7827fd83"
+    },
+    {
+      "index": 60,
+      "lat": 25.436025680634543,
+      "lon": -100.17954576177047,
+      "imageUrl": "blob:https://andresmtzc.github.io/cb22b736-f1ab-4e58-a20c-bd5bdca71b4d"
+    },
+    {
+      "index": 61,
+      "lat": 25.436083580053488,
+      "lon": -100.17956660701155,
+      "imageUrl": "blob:https://andresmtzc.github.io/069388df-f658-42dd-a902-e414f60db756"
+    },
+    {
+      "index": 62,
+      "lat": 25.43614152203738,
+      "lon": -100.17958733755593,
+      "imageUrl": "blob:https://andresmtzc.github.io/1e444120-2511-403f-8809-ce4f90047b41"
+    },
+    {
+      "index": 63,
+      "lat": 25.436199294204147,
+      "lon": -100.17960863742428,
+      "imageUrl": "blob:https://andresmtzc.github.io/291ec731-ccfd-4db3-9407-650e8908c559"
+    },
+    {
+      "index": 64,
+      "lat": 25.43625705598709,
+      "lon": -100.17962997377487,
+      "imageUrl": "blob:https://andresmtzc.github.io/c479175e-fdc5-462e-8847-b1122a9292ba"
+    },
+    {
+      "index": 65,
+      "lat": 25.436315390319322,
+      "lon": -100.1796493068453,
+      "imageUrl": "blob:https://andresmtzc.github.io/b039b5bc-27f8-43a3-99ab-22f2a4e8da51"
+    },
+    {
+      "index": 66,
+      "lat": 25.43637379055409,
+      "lon": -100.17966839236163,
+      "imageUrl": "blob:https://andresmtzc.github.io/b3eef356-5ce9-4a17-b67f-862520d9caea"
+    },
+    {
+      "index": 67,
+      "lat": 25.43643233143033,
+      "lon": -100.179686942547,
+      "imageUrl": "blob:https://andresmtzc.github.io/f62c2db5-44fb-4da7-b617-6d9c41a2860e"
+    },
+    {
+      "index": 68,
+      "lat": 25.436490578637134,
+      "lon": -100.1797065818397,
+      "imageUrl": "blob:https://andresmtzc.github.io/8e1dbdb4-f6c9-45d8-ad24-c3bff494fda4"
+    },
+    {
+      "index": 69,
+      "lat": 25.436548767614738,
+      "lon": -100.17972643920953,
+      "imageUrl": "blob:https://andresmtzc.github.io/31d8565d-d002-4c1a-8fe6-8f3c7d3706fe"
+    },
+    {
+      "index": 70,
+      "lat": 25.43660654040943,
+      "lon": -100.17974772436335,
+      "imageUrl": "blob:https://andresmtzc.github.io/42adf92d-2d35-4aad-8d69-d453b33ecba9"
+    },
+    {
+      "index": 71,
+      "lat": 25.43666424490647,
+      "lon": -100.17976924609944,
+      "imageUrl": "blob:https://andresmtzc.github.io/2ca988f1-1d7f-4c42-ac08-270fe78e9261"
+    },
+    {
+      "index": 72,
+      "lat": 25.436722132122604,
+      "lon": -100.17979013750893,
+      "imageUrl": "blob:https://andresmtzc.github.io/d3100c2f-76c2-406e-8c1f-83382b606345"
+    },
+    {
+      "index": 73,
+      "lat": 25.43678029123359,
+      "lon": -100.17981010224985,
+      "imageUrl": "blob:https://andresmtzc.github.io/0d76e614-b6c6-4fa9-be54-5348065bed24"
+    },
+    {
+      "index": 74,
+      "lat": 25.436838050531666,
+      "lon": -100.17983140115396,
+      "imageUrl": "blob:https://andresmtzc.github.io/d615c82a-e05d-4812-84b3-d7d2a73e3c0a"
+    },
+    {
+      "index": 75,
+      "lat": 25.436896204678057,
+      "lon": -100.17985119614775,
+      "imageUrl": "blob:https://andresmtzc.github.io/a9d3c74b-0898-4f5a-abaf-277c7dbf93a0"
+    },
+    {
+      "index": 76,
+      "lat": 25.436951666499866,
+      "lon": -100.17985666666198,
+      "imageUrl": "blob:https://andresmtzc.github.io/2c8c5fa5-cec2-4762-89c6-c98f17c84cf7"
+    }
+  ],
+  "controlPoints": [
+    {
+      "lon": -100.18088637020642,
+      "lat": 25.43762507878546
+    },
+    {
+      "lon": -100.18078126903659,
+      "lat": 25.437316538678473
+    },
+    {
+      "lon": -100.18067786694128,
+      "lat": 25.437025899438638
+    },
+    {
+      "lon": -100.18057363921477,
+      "lat": 25.43673901210525
+    },
+    {
+      "lon": -100.18047436008374,
+      "lat": 25.436447376356817
+    },
+    {
+      "lon": -100.18034811468519,
+      "lat": 25.436165655966548
+    },
+    {
+      "lon": -100.18027137407654,
+      "lat": 25.435868076333275
+    },
+    {
+      "lon": -100.18016859561725,
+      "lat": 25.435577922417053
+    },
+    {
+      "lon": -100.18001553042266,
+      "lat": 25.435258803607894
+    },
+    {
+      "lon": -100.17977947328171,
+      "lat": 25.435383000309084
+    },
+    {
+      "lon": -100.17940774899802,
+      "lat": 25.435564646510727
+    },
+    {
+      "lon": -100.17946345966155,
+      "lat": 25.43579595454989
+    },
+    {
+      "lon": -100.17955708371899,
+      "lat": 25.436086323498046
+    },
+    {
+      "lon": -100.17965994636175,
+      "lat": 25.436375895756882
+    },
+    {
+      "lon": -100.17985666666198,
+      "lat": 25.436951666499866
+    }
+  ],
+  "redMarkers": [
+    {
+      "sequentialIndex": 0,
+      "originalImageIndex": 1,
+      "lat": 25.43762507878546,
+      "lon": -100.18088637020642,
+      "distanceAlongRoute": 0,
+      "isLocked": true
+    },
+    {
+      "sequentialIndex": 1,
+      "originalImageIndex": 2,
+      "lat": 25.437570597825697,
+      "lon": -100.18086791156077,
+      "distanceAlongRoute": 0.00633522815042477,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 2,
+      "originalImageIndex": 3,
+      "lat": 25.43751611034309,
+      "lon": -100.18084947652034,
+      "distanceAlongRoute": 0.012670456285732398,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 3,
+      "originalImageIndex": 4,
+      "lat": 25.43746163334811,
+      "lon": -100.1808310035273,
+      "distanceAlongRoute": 0.01900568442606389,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 4,
+      "originalImageIndex": 5,
+      "lat": 25.43740717585873,
+      "lon": -100.18081246016622,
+      "distanceAlongRoute": 0.025340912576810235,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 5,
+      "originalImageIndex": 6,
+      "lat": 25.43735275084259,
+      "lon": -100.18079380031149,
+      "distanceAlongRoute": 0.031676140673436555,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 6,
+      "originalImageIndex": 7,
+      "lat": 25.437298382786267,
+      "lon": -100.18077493805829,
+      "distanceAlongRoute": 0.03801136881714096,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 7,
+      "originalImageIndex": 8,
+      "lat": 25.43724407540975,
+      "lon": -100.1807558625899,
+      "distanceAlongRoute": 0.04434659693334185,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 8,
+      "originalImageIndex": 9,
+      "lat": 25.437189815030816,
+      "lon": -100.18073662379963,
+      "distanceAlongRoute": 0.05068182508571109,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 9,
+      "originalImageIndex": 10,
+      "lat": 25.437135591022134,
+      "lon": -100.18071725966021,
+      "distanceAlongRoute": 0.05701705318722089,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 10,
+      "originalImageIndex": 11,
+      "lat": 25.437081390572644,
+      "lon": -100.1806978148026,
+      "distanceAlongRoute": 0.06335228133161876,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 11,
+      "originalImageIndex": 12,
+      "lat": 25.437027200446355,
+      "lon": -100.18067833469652,
+      "distanceAlongRoute": 0.06968750947059021,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 12,
+      "originalImageIndex": 13,
+      "lat": 25.436973053275917,
+      "lon": -100.1806587088558,
+      "distanceAlongRoute": 0.07602273757588704,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 13,
+      "originalImageIndex": 14,
+      "lat": 25.436918964399034,
+      "lon": -100.18063888675398,
+      "distanceAlongRoute": 0.08235796572699362,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 14,
+      "originalImageIndex": 15,
+      "lat": 25.43686488675549,
+      "lon": -100.18061902708371,
+      "distanceAlongRoute": 0.08869319385859623,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 15,
+      "originalImageIndex": 16,
+      "lat": 25.436810771571448,
+      "lon": -100.18059929331133,
+      "distanceAlongRoute": 0.09502842196716468,
+      "isLocked": true
+    },
+    {
+      "sequentialIndex": 16,
+      "originalImageIndex": 17,
+      "lat": 25.436750459730504,
+      "lon": -100.18057767914252,
+      "distanceAlongRoute": 0.10207727951555458,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 17,
+      "originalImageIndex": 18,
+      "lat": 25.436689909629038,
+      "lon": -100.18055690126394,
+      "distanceAlongRoute": 0.10912613704291936,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 18,
+      "originalImageIndex": 19,
+      "lat": 25.436629096934677,
+      "lon": -100.18053708266127,
+      "distanceAlongRoute": 0.11617499453968236,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 19,
+      "originalImageIndex": 20,
+      "lat": 25.436568266397824,
+      "lon": -100.18051733106796,
+      "distanceAlongRoute": 0.1232238520446232,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 20,
+      "originalImageIndex": 21,
+      "lat": 25.436507662247642,
+      "lon": -100.18049674725633,
+      "distanceAlongRoute": 0.13027270957573123,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 21,
+      "originalImageIndex": 22,
+      "lat": 25.43644756179894,
+      "lon": -100.18047443230127,
+      "distanceAlongRoute": 0.13732156711092242,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 22,
+      "originalImageIndex": 23,
+      "lat": 25.43638847163238,
+      "lon": -100.18044903718815,
+      "distanceAlongRoute": 0.14437042460989438,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 23,
+      "originalImageIndex": 24,
+      "lat": 25.436330261744864,
+      "lon": -100.18042124378145,
+      "distanceAlongRoute": 0.1514192821103239,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 24,
+      "originalImageIndex": 25,
+      "lat": 25.43627218918941,
+      "lon": -100.18039309773543,
+      "distanceAlongRoute": 0.1584681396389414,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 25,
+      "originalImageIndex": 26,
+      "lat": 25.436213480551277,
+      "lon": -100.18036663187996,
+      "distanceAlongRoute": 0.16551699717827675,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 26,
+      "originalImageIndex": 27,
+      "lat": 25.436153493566948,
+      "lon": -100.18034398492978,
+      "distanceAlongRoute": 0.17256585467213395,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 27,
+      "originalImageIndex": 28,
+      "lat": 25.436092210815087,
+      "lon": -100.1803260715331,
+      "distanceAlongRoute": 0.1796147121733117,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 28,
+      "originalImageIndex": 29,
+      "lat": 25.43603026469179,
+      "lon": -100.180311177949,
+      "distanceAlongRoute": 0.1866635697019266,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 29,
+      "originalImageIndex": 30,
+      "lat": 25.43596813557461,
+      "lon": -100.18029723739913,
+      "distanceAlongRoute": 0.19371242723441773,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 30,
+      "originalImageIndex": 31,
+      "lat": 25.435906220992962,
+      "lon": -100.18028218532281,
+      "distanceAlongRoute": 0.20076128474682362,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 31,
+      "originalImageIndex": 32,
+      "lat": 25.435844937729023,
+      "lon": -100.1802642533198,
+      "distanceAlongRoute": 0.20781014224418487,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 32,
+      "originalImageIndex": 33,
+      "lat": 25.435784006195927,
+      "lon": -100.1802448890844,
+      "distanceAlongRoute": 0.2148589997665969,
+      "isLocked": true
+    },
+    {
+      "sequentialIndex": 33,
+      "originalImageIndex": 34,
+      "lat": 25.435726520779518,
+      "lon": -100.1802255105021,
+      "distanceAlongRoute": 0.22154082339590608,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 34,
+      "originalImageIndex": 35,
+      "lat": 25.43566938979968,
+      "lon": -100.18020488783655,
+      "distanceAlongRoute": 0.22822264699426031,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 35,
+      "originalImageIndex": 36,
+      "lat": 25.43561268243313,
+      "lon": -100.18018287882913,
+      "distanceAlongRoute": 0.23490447058377362,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 36,
+      "originalImageIndex": 37,
+      "lat": 25.435556284528943,
+      "lon": -100.18015991533007,
+      "distanceAlongRoute": 0.24158629423567554,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 37,
+      "originalImageIndex": 38,
+      "lat": 25.435499204577134,
+      "lon": -100.1801391224965,
+      "distanceAlongRoute": 0.24826811781939173,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 38,
+      "originalImageIndex": 39,
+      "lat": 25.435441955091875,
+      "lon": -100.18011890314891,
+      "distanceAlongRoute": 0.25494994143418503,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 39,
+      "originalImageIndex": 40,
+      "lat": 25.435385081613685,
+      "lon": -100.18009743262648,
+      "distanceAlongRoute": 0.26163176500035934,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 40,
+      "originalImageIndex": 41,
+      "lat": 25.435329391421888,
+      "lon": -100.18007249259088,
+      "distanceAlongRoute": 0.26831358859693216,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 41,
+      "originalImageIndex": 42,
+      "lat": 25.435277696015955,
+      "lon": -100.18003891188945,
+      "distanceAlongRoute": 0.2749954121920638,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 42,
+      "originalImageIndex": 43,
+      "lat": 25.435253326585507,
+      "lon": -100.17998173153507,
+      "distanceAlongRoute": 0.28167723576749537,
+      "isLocked": true
+    },
+    {
+      "sequentialIndex": 43,
+      "originalImageIndex": 44,
+      "lat": 25.435281397904085,
+      "lon": -100.17992244419538,
+      "distanceAlongRoute": 0.28847145690370124,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 44,
+      "originalImageIndex": 45,
+      "lat": 25.435321115887252,
+      "lon": -100.17987104235777,
+      "distanceAlongRoute": 0.2952656780399071,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 45,
+      "originalImageIndex": 46,
+      "lat": 25.43535988281291,
+      "lon": -100.17981877059675,
+      "distanceAlongRoute": 0.302059899176113,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 46,
+      "originalImageIndex": 47,
+      "lat": 25.435391758010542,
+      "lon": -100.1797611526107,
+      "distanceAlongRoute": 0.3088541203123189,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 47,
+      "originalImageIndex": 48,
+      "lat": 25.435417692318428,
+      "lon": -100.17969989886491,
+      "distanceAlongRoute": 0.31564834144852477,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 48,
+      "originalImageIndex": 49,
+      "lat": 25.435442118072128,
+      "lon": -100.17963788037622,
+      "distanceAlongRoute": 0.32244256258473064,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 49,
+      "originalImageIndex": 50,
+      "lat": 25.43546686563593,
+      "lon": -100.17957601934015,
+      "distanceAlongRoute": 0.3292367837209365,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 50,
+      "originalImageIndex": 51,
+      "lat": 25.435493492899848,
+      "lon": -100.17951513023337,
+      "distanceAlongRoute": 0.33603100485714243,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 51,
+      "originalImageIndex": 52,
+      "lat": 25.435524317883853,
+      "lon": -100.17945675475494,
+      "distanceAlongRoute": 0.3428252259933483,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 52,
+      "originalImageIndex": 53,
+      "lat": 25.435565420211162,
+      "lon": -100.17940720890209,
+      "distanceAlongRoute": 0.3496194471295542,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 53,
+      "originalImageIndex": 54,
+      "lat": 25.435623453240837,
+      "lon": -100.17939123727385,
+      "distanceAlongRoute": 0.35641366826576004,
+      "isLocked": true
+    },
+    {
+      "sequentialIndex": 54,
+      "originalImageIndex": 55,
+      "lat": 25.43568386107973,
+      "lon": -100.17941142732815,
+      "distanceAlongRoute": 0.3634604740312708,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 55,
+      "originalImageIndex": 56,
+      "lat": 25.435741275162176,
+      "lon": -100.17944112996933,
+      "distanceAlongRoute": 0.37050727979678155,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 56,
+      "originalImageIndex": 57,
+      "lat": 25.435800815518814,
+      "lon": -100.17946486107292,
+      "distanceAlongRoute": 0.3775540855622923,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 57,
+      "originalImageIndex": 58,
+      "lat": 25.435861978511486,
+      "lon": -100.1794832293519,
+      "distanceAlongRoute": 0.38460089132780306,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 58,
+      "originalImageIndex": 59,
+      "lat": 25.435922894927245,
+      "lon": -100.17950257859954,
+      "distanceAlongRoute": 0.3916476970933138,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 59,
+      "originalImageIndex": 60,
+      "lat": 25.435983650493704,
+      "lon": -100.17952253915897,
+      "distanceAlongRoute": 0.3986945028588246,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 60,
+      "originalImageIndex": 61,
+      "lat": 25.43604430539334,
+      "lon": -100.17954287203337,
+      "distanceAlongRoute": 0.4057413086243354,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 61,
+      "originalImageIndex": 62,
+      "lat": 25.436104899977533,
+      "lon": -100.17956342420788,
+      "distanceAlongRoute": 0.41278811438984614,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 62,
+      "originalImageIndex": 63,
+      "lat": 25.436165293925832,
+      "lon": -100.17958468681732,
+      "distanceAlongRoute": 0.4198349201553569,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 63,
+      "originalImageIndex": 64,
+      "lat": 25.43622552053398,
+      "lon": -100.17960652514165,
+      "distanceAlongRoute": 0.42688172592086765,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 64,
+      "originalImageIndex": 65,
+      "lat": 25.436285776569058,
+      "lon": -100.17962826357629,
+      "distanceAlongRoute": 0.4339285316863784,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 65,
+      "originalImageIndex": 66,
+      "lat": 25.43634615022827,
+      "lon": -100.17964959795036,
+      "distanceAlongRoute": 0.44097533745188916,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 66,
+      "originalImageIndex": 67,
+      "lat": 25.436406630354856,
+      "lon": -100.17967055954021,
+      "distanceAlongRoute": 0.4480221432173999,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 67,
+      "originalImageIndex": 68,
+      "lat": 25.436467155841363,
+      "lon": -100.17969136013797,
+      "distanceAlongRoute": 0.45506894898291067,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 68,
+      "originalImageIndex": 69,
+      "lat": 25.436527699701358,
+      "lon": -100.17971209508777,
+      "distanceAlongRoute": 0.4621157547484214,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 69,
+      "originalImageIndex": 70,
+      "lat": 25.436588254541,
+      "lon": -100.17973279069919,
+      "distanceAlongRoute": 0.46916256051393224,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 70,
+      "originalImageIndex": 71,
+      "lat": 25.43664881673951,
+      "lon": -100.1797534599009,
+      "distanceAlongRoute": 0.476209366279443,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 71,
+      "originalImageIndex": 72,
+      "lat": 25.43670938390673,
+      "lon": -100.1797741112531,
+      "distanceAlongRoute": 0.48325617204495375,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 72,
+      "originalImageIndex": 73,
+      "lat": 25.43676995456027,
+      "lon": -100.17979475007408,
+      "distanceAlongRoute": 0.4903029778104645,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 73,
+      "originalImageIndex": 74,
+      "lat": 25.43683052724028,
+      "lon": -100.17981538161158,
+      "distanceAlongRoute": 0.49734978357597526,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 74,
+      "originalImageIndex": 75,
+      "lat": 25.436891099836856,
+      "lon": -100.17983601345978,
+      "distanceAlongRoute": 0.504396589341486,
+      "isLocked": false
+    },
+    {
+      "sequentialIndex": 75,
+      "originalImageIndex": 76,
+      "lat": 25.436951666499866,
+      "lon": -100.17985666666198,
+      "distanceAlongRoute": 0.5114433951069968,
+      "isLocked": true
+    }
+  ],
+  "marriages": [],
+  "antiMarriages": []
+}
